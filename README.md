@@ -1,6 +1,6 @@
-# NimbusOps
+# Linux Diag Playground
 
-Workspace and notes for Linux system checks, container/API experiments, and operational troubleshooting.
+Practice workspace for Linux system checks, command/diagnostic snapshots, and small Node.js/Express experiments.
 
 ## Contents
 
